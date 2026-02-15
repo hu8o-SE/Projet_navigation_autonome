@@ -1,0 +1,4 @@
+<launch>
+  <node pkg="suiveur_ball" type="detection_navigation.py" name="detection_navigation"/>
+  <node pkg="suiveur_ball" type="controle_navigation.py" name="controle_navigation"/>
+</launch>
